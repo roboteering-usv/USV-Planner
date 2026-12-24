@@ -71,11 +71,11 @@ this file is the handover record):
 
 | Check | Result |
 |---|---|
-| `USV Planner Windows Release` workflow, tag `usv-v0.1.0` | _pending_ |
-| Local build with `Windows\build-portable.ps1` on a clean Windows 11 PC | _pending_ |
-| ZIP launches while installed Mission Planner is open | _pending_ |
-| Motorboat SITL: live telemetry | _pending_ |
-| Motorboat SITL: mission upload, read-back and AUTO run | _pending_ |
+| `USV Planner Windows Release` workflow, tag `usv-v0.1.0` | passed 25 Dec 2026 |
+| Local build with `Windows\build-portable.ps1` on a clean Windows 11 PC |passed 25 Dec 2026|
+| ZIP launches while installed Mission Planner is open |passed 25 Dec 2026|
+| Motorboat SITL: live telemetry | passed 25 Dec 2026 |
+| Motorboat SITL: mission upload, read-back and AUTO run | passed 25 Dec 2026 |
 | Nautix 2.1 bench check (Roboteering hardware) | _Roboteering_ |
 
 ## Build walkthrough (outline for the recording / live session)
